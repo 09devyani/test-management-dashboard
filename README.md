@@ -3,7 +3,7 @@
 A test-execution tracking dashboard that works with **any test tool**: one engine, one
 config file per tool, no new code for each client.
 
-> **Note:** Built at Bristlecone for client GROWMARK. The code and test data belong to the
+> **Note:** Built at Bristlecone for client US Agribussiness. The code and test data belong to the
 > company and the client, so this repository describes the project only.
 
 ---
